@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KukuLink Ultimate</title>
+
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+
+<meta name="theme-color" content="#ff9800">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="splash-screen">
+<div class="splash-content">
+<img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png">
+<h1>KukuLink</h1>
+<p>Smart Poultry Marketplace</p>
+</div>
+</div>
+
+<header>
+
+<div class="topbar">
+
+<div class="logo">
+
+<img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png">
+
+<div>
+<h2>KukuLink</h2>
+<span>Poultry Super App</span>
+</div>
+
+</div>
+
+<div class="menu-icon">
+<i class="fas fa-bars"></i>
+</div>
+
+</div>
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#feed">Feed</a>
+<a href="#market">Market</a>
+<a href="#vets">Vets</a>
+<a href="#calendar">Calendar</a>
+<a href="#payments">Payments</a>
+<a href="#gps">GPS</a>
+<a href="#profile">Profile</a>
+
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-card">
+
+<h1>Africa's Poultry Super Platform</h1>
+
+<p>
+Farmers, veterinarians, suppliers,
+buyers and hatcheries connected in one modern platform.
+</p>
+
+<div class="hero-buttons">
+
+<button onclick="openRegister()">
+Create Account
+</button>
+
+<button onclick="openLogin()">
+Login
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat-card">
+<h2>15K+</h2>
+<p>Farmers</p>
+</div>
+
+<div class="stat-card">
+<h2>620+</h2>
+<p>Veterinarians</p>
+</div>
+
+<div class="stat-card">
+<h2>8K+</h2>
+<p>Suppliers</p>
+</div>
+
+</section>
+
+<h2 class="section-title">Farmer Social Feed</h2>
+
+<section class="feed-section" id="feed">
+
+<div class="post-card">
+
+<div class="post-top">
+
+<img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?q=80&w=400">
+
+<div>
+<h3>Golden Poultry Farm</h3>
+<span>2 minutes ago</span>
+</div>
+
+</div>
+
+<p>
+Vaccinated 500 chicks successfully today 🐣
+</p>
+
+<div class="post-buttons">
+
+<button><i class="fas fa-heart"></i> Like</button>
+
+<button><i class="fas fa-comment"></i> Comment</button>
+
+<button><i class="fas fa-share"></i> Share</button>
+
+</div>
+
+</div>
+
+<div class="post-card">
+
+<div class="post-top">
+
+<img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?q=80&w=400">
+
+<div>
+<h3>Smart Hatchery</h3>
+<span>15 minutes ago</span>
+</div>
+
+</div>
+
+<p>
+New automatic incubators available for delivery.
+</p>
+
+<div class="post-buttons">
+
+<button><i class="fas fa-heart"></i> Like</button>
+
+<button><i class="fas fa-comment"></i> Comment</button>
+
+<button><i class="fas fa-share"></i> Share</button>
+
+</div>
+
+</div>
+
+</section>
+
+<h2 class="section-title">Marketplace</h2>
+
+<section class="market-grid" id="market">
+
+<div class="market-card">
+
+<img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?q=80&w=800">
+
+<h3>Chicken Feed</h3>
+
+<p>
+Premium broiler and layer feed available.
+</p>
+
+<button>Buy Now</button>
+
+</div>
+
+<div class="market-card">
+
+<img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?q=80&w=800">
+
+<h3>Live Poultry</h3>
+
+<p>
+Buy and sell chickens directly.
+</p>
+
+<button>Explore</button>
+
+</div>
+
+<div class="market-card">
+
+<img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?q=80&w=800">
+
+<h3>Incubators</h3>
+
+<p>
+Modern hatchery systems for farms.
+</p>
+
+<button>View</button>
+
+</div>
+
+<div class="market-card">
+
+<img src="https://images.unsplash.com/photo-1589923188900-85dae523342b?q=80&w=800">
+
+<h3>Vaccines</h3>
+
+<p>
+Veterinary medicines and vaccines.
+</p>
+
+<button>Order</button>
+
+</div>
+
+</section>
+
+<h2 class="section-title">Veterinary Services</h2>
+
+<section class="vet-grid" id="vets">
+
+<div class="vet-card">
+
+<h3>Dr Sarah K.</h3>
+
+<p>Poultry Disease Specialist</p>
+
+<div class="vet-buttons">
+
+<button>Email</button>
+
+<button>Call</button>
+
+</div>
+
+</div>
+
+<div class="vet-card">
+
+<h3>Emergency Vet</h3>
+
+<p>24/7 Poultry Emergency Support</p>
+
+<div class="vet-buttons">
+
+<button>Email</button>
+
+<button>Call</button>
+
+</div>
+
+</div>
+
+</section>
+
+<h2 class="section-title">Farm Calendar</h2>
+
+<section class="calendar-section" id="calendar">
+
+<div class="calendar-card">
+🐣 Vaccination — Tomorrow 9AM
+</div>
+
+<div class="calendar-card">
+🚚 Feed Delivery — Friday
+</div>
+
+<div class="calendar-card">
+💊 Medicine Reminder — Monday
+</div>
+
+</section>
+
+<h2 class="section-title">Notifications</h2>
+
+<section class="notifications">
+
+<div class="notify-card">
+Low feed stock alert.
+</div>
+
+<div class="notify-card">
+New veterinarian available nearby.
+</div>
+
+<div class="notify-card">
+Farm delivery arriving soon.
+</div>
+
+</section>
+
+<h2 class="section-title">Payments</h2>
+
+<section class="payments-grid" id="payments">
+
+<div class="payment-card">
+MTN Mobile Money
+</div>
+
+<div class="payment-card">
+Airtel Money
+</div>
+
+<div class="payment-card">
+Visa / Mastercard
+</div>
+
+<div class="payment-card">
+PayPal
+</div>
+
+</section>
+
+<h2 class="section-title">GPS Farm Locator</h2>
+
+<section class="gps-section" id="gps">
+
+<p>
+Locate farms and suppliers using GPS and Google Maps.
+</p>
+
+<button onclick="window.open('https://maps.google.com')">
+Open Google Maps
+</button>
+
+</section>
+
+<h2 class="section-title">Verified Farmer Profile</h2>
+
+<section class="profile-section" id="profile">
+
+<img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png">
+
+<h3>Verified Poultry Farmer</h3>
+
+<p>
+Upload National ID and Business License for verification.
+</p>
+
+<button>Upload Documents</button>
+
+</section>
+
+<footer>
+
+<h2>KukuLink</h2>
+
+<p>
+Modern Poultry Social Marketplace Platform
+</p>
+
+<div class="social-links">
+
+<a href="https://facebook.com">
+<i class="fab fa-facebook"></i>
+</a>
+
+<a href="https://instagram.com">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://tiktok.com">
+<i class="fab fa-tiktok"></i>
+</a>
+
+<a href="https://youtube.com">
+<i class="fab fa-youtube"></i>
+</a>
+
+</div>
+
+</footer>
+
+<div class="modal" id="loginModal">
+
+<div class="modal-content">
+
+<h2>Login</h2>
+
+<input type="email" placeholder="Email">
+
+<input type="password" placeholder="Password">
+
+<button>Login</button>
+
+<button onclick="closeLogin()">
+Close
+</button>
+
+</div>
+
+</div>
+
+<div class="modal" id="registerModal">
+
+<div class="modal-content">
+
+<h2>Create Account</h2>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email">
+
+<input type="date">
+
+<input type="text" placeholder="Location">
+
+<input type="password" placeholder="Password">
+
+<button>Send OTP</button>
+
+<button onclick="closeRegister()">
+Close
+</button>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
